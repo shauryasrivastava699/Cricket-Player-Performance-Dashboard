@@ -1,0 +1,6 @@
+{
+  "name": "IPL Cricket Player Performance Dashboard",
+  "description": "Interactive Power BI-style IPL cricket player analytics dashboard with date-range slicers, user match input, official benchmark verification, and exportable Vercel, Python, Oracle SQL, and Power BI project ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
